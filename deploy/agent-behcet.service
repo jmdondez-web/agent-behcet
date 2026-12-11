@@ -1,0 +1,13 @@
+[Unit]
+Description=Agent Behcet - bot Telegram Q&A
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/agent-behcet
+ExecStart=/opt/agent-behcet/venv/bin/python bot_qa.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,8 @@
+[Unit]
+Description=Agent Behcet - veille hebdo (collecte + synthese)
+
+[Service]
+Type=oneshot
+WorkingDirectory=/opt/agent-behcet
+ExecStart=/opt/agent-behcet/venv/bin/python collecte.py
+ExecStartPost=/opt/agent-behcet/venv/bin/python synthese.py
